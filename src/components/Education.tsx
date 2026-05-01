@@ -22,9 +22,9 @@ const eduData = [
 
 export default function Education() {
   return (
-    <section id="education" className="section-padding bg-slate-100/50">
+    <section id="education" className="section-padding bg-slate-800/50">
       <div className="max-w-4xl mx-auto">
-        <h2 className="text-3xl font-bold text-slate-900 mb-12 text-center">Education</h2>
+        <h2 className="text-3xl font-bold text-white mb-12 text-center">Education</h2>
         
         <div className="space-y-6">
           {eduData.map((item, index) => (
@@ -34,21 +34,21 @@ export default function Education() {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center gap-6"
+              className="bg-slate-900 p-8 rounded-2xl border border-slate-800 shadow-sm flex flex-col md:flex-row md:items-center gap-6"
             >
-              <div className="p-4 bg-slate-50 rounded-2xl shrink-0 w-max self-start md:self-center">
+              <div className="p-4 bg-slate-950 rounded-2xl shrink-0 w-max self-start md:self-center">
                 {item.icon}
               </div>
               <div className="flex-1">
                 <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
-                  <h3 className="text-xl font-bold text-slate-900">{item.degree}</h3>
+                  <h3 className="text-xl font-bold text-white">{item.degree}</h3>
                   <div className="flex items-center gap-2 text-sm font-medium text-slate-500 mt-1 md:mt-0">
                     <Calendar size={14} />
                     {item.period}
                   </div>
                 </div>
-                <p className="text-slate-600 mb-2">{item.institution}</p>
-                <span className="inline-block px-3 py-1 bg-slate-50 text-slate-900 font-bold border border-slate-100 rounded-lg text-sm">
+                <p className="text-slate-400 mb-2">{item.institution}</p>
+                <span className="inline-block px-3 py-1 bg-slate-950 text-white font-bold border border-slate-800 rounded-lg text-sm">
                   {item.score}
                 </span>
               </div>

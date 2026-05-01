@@ -23,11 +23,11 @@ const skillCategories = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="section-padding bg-slate-100/50">
+    <section id="skills" className="section-padding bg-slate-800/50">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Core Skills</h2>
-          <p className="text-slate-600">Technologies and tools I use to bring ideas to life.</p>
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Core Skills</h2>
+          <p className="text-slate-400">Technologies and tools I use to bring ideas to life.</p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
@@ -38,19 +38,19 @@ export default function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="bg-white p-8 rounded-2xl shadow-sm border border-slate-200"
+              className="bg-slate-900 p-8 rounded-2xl shadow-sm border border-slate-800"
             >
               <div className="flex items-center gap-3 mb-6">
-                <div className="p-2 bg-slate-50 rounded-lg">
+                <div className="p-2 bg-slate-950 rounded-lg">
                   {category.icon}
                 </div>
-                <h3 className="text-xl font-bold text-slate-900">{category.title}</h3>
+                <h3 className="text-xl font-bold text-white">{category.title}</h3>
               </div>
               <div className="flex flex-wrap gap-2">
                 {category.skills.map((skill) => (
                   <span
                     key={skill}
-                    className="px-3 py-1.5 bg-slate-50 text-slate-700 text-sm font-medium rounded-lg border border-slate-100"
+                    className="px-3 py-1.5 bg-slate-950 text-slate-200 text-sm font-medium rounded-lg border border-slate-800"
                   >
                     {skill}
                   </span>

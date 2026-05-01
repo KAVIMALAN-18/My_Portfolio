@@ -26,11 +26,11 @@ export default function Navbar() {
     <nav
       id="navbar"
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-        scrolled ? 'bg-white/80 backdrop-blur-md border-b border-slate-200 py-3 shadow-sm' : 'bg-transparent py-5'
+        scrolled ? 'bg-slate-900/80 backdrop-blur-md border-b border-slate-800 py-3 shadow-sm' : 'bg-transparent py-5'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
-        <a href="#" className="text-2xl font-bold tracking-tight text-slate-900">
+        <a href="#" className="text-2xl font-bold tracking-tight text-white">
           Kavimalan<span className="text-blue-600"> K</span>
         </a>
 
@@ -40,7 +40,7 @@ export default function Navbar() {
             <a
               key={section.name}
               href={section.href}
-              className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors"
+              className="text-sm font-medium text-slate-400 hover:text-blue-600 transition-colors"
             >
               {section.name}
             </a>
@@ -51,7 +51,7 @@ export default function Navbar() {
         <button
           id="mobile-menu-toggle"
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden p-2 text-slate-600 hover:text-slate-900 transition-colors"
+          className="md:hidden p-2 text-slate-400 hover:text-white transition-colors"
           aria-label="Toggle menu"
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -65,7 +65,7 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="absolute top-full left-0 w-full bg-white border-b border-slate-200 md:hidden"
+            className="absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800 md:hidden"
           >
             <div className="flex flex-col p-6 space-y-4">
               {sections.map((section) => (
@@ -73,7 +73,7 @@ export default function Navbar() {
                   key={section.name}
                   href={section.href}
                   onClick={() => setIsOpen(false)}
-                  className="text-lg font-medium text-slate-600 hover:text-blue-600"
+                  className="text-lg font-medium text-slate-400 hover:text-blue-600"
                 >
                   {section.name}
                 </a>

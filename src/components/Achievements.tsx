@@ -28,7 +28,7 @@ export default function Achievements() {
   return (
     <section id="achievements" className="section-padding">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-3xl font-bold text-slate-900 mb-12 text-center">Achievements & Certifications</h2>
+        <h2 className="text-3xl font-bold text-white mb-12 text-center">Achievements & Certifications</h2>
         
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {achievements.map((item, index) => (
@@ -38,13 +38,13 @@ export default function Achievements() {
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow"
+              className="bg-slate-900 p-6 rounded-2xl border border-slate-800 shadow-sm hover:shadow-md transition-shadow"
             >
-              <div className="p-3 bg-slate-50 rounded-xl w-max mb-5">
+              <div className="p-3 bg-slate-950 rounded-xl w-max mb-5">
                 {item.icon}
               </div>
-              <h3 className="text-lg font-bold text-slate-900 mb-2">{item.title}</h3>
-              <p className="text-slate-600 text-sm leading-relaxed">
+              <h3 className="text-lg font-bold text-white mb-2">{item.title}</h3>
+              <p className="text-slate-400 text-sm leading-relaxed">
                 {item.description}
               </p>
             </motion.div>
