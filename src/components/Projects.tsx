@@ -77,10 +77,7 @@ export default function Projects() {
                 </p>
               </div>
               
-              <div className="mt-8 flex items-center justify-between">
-                <a href={project.github} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-blue-600 flex items-center gap-2">
-                  Source Code
-                </a>
+              <div className="mt-8 flex items-center justify-end">
                 <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-blue-600 flex items-center gap-2">
                   Live Demo
                 </a>
