@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Send, Github, Linkedin, Mail, MapPin, CheckCircle, AlertCircle } from 'lucide-react';
 
