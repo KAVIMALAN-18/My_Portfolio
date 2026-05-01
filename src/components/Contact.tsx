@@ -34,7 +34,7 @@ export default function Contact() {
           'Accept': 'application/json'
         },
         body: JSON.stringify({
-          access_key: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY,
+          access_key: "43f2fe46-9c88-42ed-b091-ec17ee163b80",
           name: formData.name,
           email: formData.email,
           message: formData.message,
