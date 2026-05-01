@@ -27,24 +27,23 @@ export default function Contact() {
     setErrorMessage('');
 
     try {
+      const formDataToSend = new FormData();
+      formDataToSend.append("access_key", "43f2fe46-9c88-42ed-b091-ec17ee163b80");
+      formDataToSend.append("name", formData.name);
+      formDataToSend.append("email", formData.email);
+      formDataToSend.append("message", formData.message);
+      formDataToSend.append("subject", `New Portfolio Message from ${formData.name}`);
+      formDataToSend.append("from_name", "Portfolio Contact Form");
+
       const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: JSON.stringify({
-          access_key: "43f2fe46-9c88-42ed-b091-ec17ee163b80",
-          name: formData.name,
-          email: formData.email,
-          message: formData.message,
-          subject: `New Portfolio Message from ${formData.name}`,
-          from_name: "Portfolio Contact Form",
-        })
+        body: formDataToSend
       });
 
-      if (!response.ok) {
-        throw new Error("Failed to send message.");
+      const result = await response.json();
+      if (!response.ok || !result.success) {
+        console.error("Web3Forms Error:", result);
+        throw new Error(result.message || "Failed to send message.");
       }
 
       setSubmitStatus('success');
@@ -52,7 +51,7 @@ export default function Contact() {
     } catch (error: any) {
       console.error("Form Error:", error);
       setSubmitStatus('error');
-      setErrorMessage("Failed to send message. Please try again later.");
+      setErrorMessage(error.message || "Failed to send message. Please try again later.");
     } finally {
       setIsSubmitting(false);
     }
