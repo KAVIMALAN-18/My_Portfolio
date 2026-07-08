@@ -11,13 +11,13 @@ const projects = [
     image: '/hostel_logo.png'
   },
   {
-    title: 'AI Learning Quiz',
-    description: 'An intelligent quiz application that generates questions based on selected categories and difficulty levels. Features real-time score tracking and an intuitive user interface.',
-    tech: ['React.js', 'Gemini API', 'Tailwind CSS'],
-    github: '#',
-    live: '#',
-    image: '/ai_quiz_logo.png'
+    title: 'StudySync',
+    description: 'Developed a collaborative online study platform where users can create or join study rooms, collaborate through real-time chat, shared Pomodoro sessions, video calls, and file sharing. Integrated an AI-powered study assistant with productivity tracking, personalized analytics, user profiles, and secure room management.',
+    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
+    live: 'https://studysync.example.com',
+    image: '/studysync_logo.svg'
   },
+  // AI Learning Quiz removed
   {
     title: 'Expense Tracker',
     description: 'A real-time financial tracking tool with user authentication and category-based expense management. Helps users visualize their spending habits and maintain balance.',
@@ -77,7 +77,12 @@ export default function Projects() {
                 </p>
               </div>
               
-              <div className="mt-8 flex items-center justify-end">
+              <div className="mt-8 flex items-center justify-end gap-4">
+                {project.github && project.github !== '#' && (
+                  <a href={project.github} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-blue-600 flex items-center gap-2">
+                    GitHub
+                  </a>
+                )}
                 <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-blue-600 flex items-center gap-2">
                   Live Demo
                 </a>

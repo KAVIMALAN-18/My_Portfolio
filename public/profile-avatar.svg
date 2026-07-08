@@ -1,0 +1,17 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="200" fill="url(#bg)"/>
+  <circle cx="200" cy="170" r="96" fill="#F8FAFC"/>
+  <path d="M120 328C126 258 162 222 200 222C238 222 274 258 280 328" fill="#F8FAFC"/>
+  <circle cx="200" cy="168" r="70" fill="#F1B37B"/>
+  <!-- removed dark hair/outline to keep avatar light-only -->
+  <path d="M145 146C145 111.817 171.817 85 206 85H214C248.183 85 275 111.817 275 146V152C275 186.183 248.183 213 214 213H206C171.817 213 145 186.183 145 152V146Z" fill="none"/>
+  <path d="M132 154C132 104.771 168.771 68 218 68C267.229 68 304 104.771 304 154V158C304 188.421 279.421 213 249 213H187C156.579 213 132 188.421 132 158V154Z" fill="none"/>
+  <path d="M173 147C173 111.817 200.817 84 236 84C271.183 84 299 111.817 299 147V152C299 186.183 271.183 213 236 213C200.817 213 173 186.183 173 152V147Z" fill="none"/>
+  <path d="M132 246C157 224 180 212 200 212C220 212 243 224 268 246" stroke="none" stroke-width="16" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+</svg>

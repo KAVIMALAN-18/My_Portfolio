@@ -14,10 +14,10 @@ export default function About() {
         </div>
         <div className="md:col-span-2 space-y-6">
           <p className="text-lg text-slate-400 leading-relaxed">
-            I am a passionate Web Developer with experience in building responsive and API-driven web applications using modern technologies. My focus is on creating clean, efficient, and scalable user interfaces that provide seamless user experiences.
+            I am a dedicated web developer with experience building responsive, API-driven applications using modern technologies. My focus is on creating efficient, scalable, and user-centered digital experiences.
           </p>
           <p className="text-lg text-slate-400 leading-relaxed">
-            I specialize in developing frontend components with React.js and integrating them with backend services using Node.js and Express.js, while effectively leveraging tools like Git and Postman to streamline my development workflows.
+            I specialize in developing robust front-end interfaces with React.js and integrating them with back-end services using Node.js and Express.js, while leveraging tools such as Git and Postman to maintain a reliable and efficient workflow.
           </p>
           <div className="flex flex-wrap gap-8 pt-4">
             <div>
