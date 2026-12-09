@@ -1,3 +1,4 @@
+// src/config/contactInfo.ts – kept for backward compatibility
 export const contactConfig = {
   name: 'Kavimalan K',
   email: 'kavimalan06@gmail.com',
